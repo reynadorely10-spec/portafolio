@@ -1,0 +1,156 @@
+/*Importando fuentes de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@400;600&display=swap');
+
+:root{
+    --color-primario: #000000;
+    --color-secundario: #F6F6F6;
+    --color-terciario: #22D4FD;
+
+    --fuente-montserrat: 'Montserrat', sans-serif;
+    
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    /*height: 100vh; Hace que el body ocupe toda la altura de la ventana del navegador*/
+    box-sizing: border-box; /*Incluye el padding y el border en el tamaño total del elemento*/
+}
+
+.header{
+    padding: 2% 0% 0% 15%;
+}
+.header_menu{
+    display: flex;
+    gap:80px;
+
+
+}
+.header__menu__link{
+    font-size: 1.5rem;
+    color: var(--color-terciario);
+    padding: 10px 15px;
+    text-decoration: none;
+    font-family: Arial; 
+    font-weight: 600;
+    text-decoration: none;
+    
+
+}
+.header__menu__link:hover{
+    background-color: #272727;
+    cursor: poiner;
+}
+.presentacion{ 
+    padding: 5% 15%;
+    display: flex;
+    align-items: center; /*Alinea los elementos verticalmente en el centro*/    
+    justify-content: space-between; /*Distribuye el espacio entre los elementos*/
+    gap:82px;
+
+}
+.presentacion_contenido{
+    width: 50%;
+    display: flex; /* el elemeno se convierte en un contenedor Flexbox*/
+    flex-direction: column; /* Cambia la dirección principal en la que se colocan los elementos hijos dentro del contenedor flexbox*/
+    gap: 40px;
+
+}
+.titulo-destaque{
+    color: var(--color-terciario);
+}
+.presentacion_contenido_titulo{
+    font-size: 2rem;
+    font-family: "Epunda Slab", serif;
+}
+.presentacion_contenido_texto{
+font-size: 1.125rem;
+font-family: 'Monserrat', sans-serif;
+
+
+}
+.presentacion__enlaces{
+    display: flex;
+   justify-content: space-between;  /*Centrar los elementos horizontalmente*/
+    /*Alinea los elementos verticalmente en el centro
+    padding: 10px 20px;
+    font-size: 13px;
+    margin: 10px;
+    gap: 15px;*/
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+.presentacion_enlaces_subtitulo{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+.presentacion_enlaces_link{ /*Estilizando botones*/
+    width: 50%; /*Establece el ancho de los botones*/
+    text-align: center; /*Centrar el texto dentro de los botones*/
+    padding: 7.5px 0; /*Espaciado interno de los botones*/
+    font-size: 1.5rem; /*Tamaño de la fuente*/
+    font-weight: 600; /*Grosor de la fuente*/
+    font-family: 'Epunda Slab', serif; /*Fuente de los botones*/
+    text-decoration: none; /*Elimina la descoración predeterminada del texto*/
+    color: var(--color-secundario); /*Color del texto*/
+    border-radius: 8px;  /*redondea las esquinas de los botones*/
+    display: flex;
+    justify-content: center;
+    border: 2px solid var(--color-terciario);
+    gap:16px;
+    font-family:'Monserrat', sans-serif;
+}
+.presentacion_enlaces_link:hover{
+    background-color: #272727;
+    padding: 3%;
+    cursor: pointer;
+}
+.presentacion_imagen{
+    width: 50%;
+
+}
+.footer{
+    background-color: var(--color-secundario);
+    padding: 24px;
+    color: var(--color-terciario);
+    text-align: center; 
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+@media(max-width: 1200px){
+
+    .header{
+        padding: 10%;
+
+    }
+    .header_menu{
+        justify-content: center;
+
+    }
+    .presentacion{
+        flex-direction: column-reverse;
+        padding: 5%; 
+    }
+    .presentcion_contenido{
+        width: auto;
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
